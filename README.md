@@ -1,5 +1,8 @@
 # NeRF: Neural Radiance Fields in TensorFlow
+
 This project is a simple implementation of Neural Radiance Fields (NeRF) in TensorFlow. NeRF uses a neural network to represent 3D scenes and can create realistic new views from a few input images.
+
+![NeRF Example Animation](output.gif)
 
 ## Features
 - Minimal, readable implementation of NeRF
